@@ -1,0 +1,7 @@
+# Налаштування фізики та світу користувача
+jump_force=10.5
+gravity=25.0
+move_speed=5.0
+air_control=0.8
+flight=false
+fly_speed=50.0
